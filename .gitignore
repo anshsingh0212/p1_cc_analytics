@@ -1,0 +1,5 @@
+data/*.csv
+outputs/*.joblib
+__pycache__/
+*.pyc
+.venv/
